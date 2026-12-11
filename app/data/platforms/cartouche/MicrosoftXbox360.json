@@ -47,6 +47,16 @@
       "killPackageProcesses": false,
       "killPackageProcessesWarning": true,
       "extra": ""
+    },
+    {
+            "name": "xbox360 - XenDroid+",
+      "uniqueId": "xbox360.xendroid.compose.fork",
+      "description": "Supported extensions: iso, xex, zar.",
+      "acceptedFilenameRegex": "^(.*)\\.(?:iso|xex|zar)$",
+      "amStartArguments": "-n xendroid.compose.fork/.EmulatorHostActivity\n -a android.intent.action.VIEW\n -d {file.uri}",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "extra": ""
     }
   ]
 }
